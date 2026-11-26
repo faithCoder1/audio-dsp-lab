@@ -1,6 +1,6 @@
 # audio-dsp-lab
 
-From-scratch implementations of adaptive filters and acoustic feedback (howling) control, built toward benchmarking the Market Paradigm howling controller against standard methods.
+From-scratch implementations of adaptive filters and acoustic feedback (howling) control, built toward benchmarking a new howling controller against standard methods.
 
 ## Roadmap
 
@@ -8,7 +8,7 @@ From-scratch implementations of adaptive filters and acoustic feedback (howling)
 - [ ] LMS / NLMS system identification
 - [ ] Howling loop simulator (mic, amplifier, loudspeaker, room)
 - [ ] Baseline: frequency shifting / adaptive notch filter
-- [ ] Market Paradigm controller vs baselines (added stable gain, PESQ, STOI)
+- [ ] New controller vs baselines (added stable gain, PESQ, STOI)
 
 ## Setup
 
@@ -25,4 +25,4 @@ python scripts/check_setup.py
 
 ## Author
 
-Emmanuel Yesufu, Obafemi Awolowo University
+Oluyemisi Yesufu, Obafemi Awolowo University
