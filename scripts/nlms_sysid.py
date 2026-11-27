@@ -57,7 +57,7 @@ def nlms(x, d, h_true, mu, eps=1e-6):
     for n in range(len(x)):
         x_vec = x[n - L + 1:n + 1][::-1] if n >= L - 1 else np.r_[x[n::-1], np.zeros(L - n - 1)]
         e = d[n] - w @ x_vec
-        w += mu * e * x_vec / (x_vec @ x_vec + eps)   # NLMS update
+        w += mu *e*x_vec/(x_vec @ x_vec +eps)   # NLMS update
         h = h_true[n]
         mis[n] = 20 * np.log10(np.linalg.norm(h - w) / np.linalg.norm(h))
     return mis
@@ -85,6 +85,7 @@ runs = {
     "NLMS, mu = 0.1": nlms(x, d, h_true, 0.1),
     "NLMS, mu = 0.5": nlms(x, d, h_true, 0.5),
     "NLMS, mu = 1.0": nlms(x, d, h_true, 1.0),
+    "NLMS, mu = 2.1": nlms(x, d, h_true, 2.1),
 }
 
 t = np.arange(N) / FS
